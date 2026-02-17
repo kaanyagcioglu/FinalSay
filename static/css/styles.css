@@ -1,0 +1,67 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.navbar {
+    backdrop-filter: blur(10px);
+}
+
+.logo-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: radial-gradient(circle at 0% 0%, #38bdf8, #4f46e5 40%, #0f172a 100%);
+    color: #f9fafb;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    box-shadow: 0 0.4rem 1rem rgba(15, 23, 42, 0.5);
+}
+
+.card-header h5 {
+    font-size: 1rem;
+}
+
+.criterion-row,
+.alternative-row {
+    border-radius: 0.5rem;
+    padding: 0.4rem 0.5rem;
+    margin-bottom: 0.25rem;
+    background-color: rgba(248, 249, 250, 0.9);
+}
+
+.criterion-row:nth-child(odd),
+.alternative-row:nth-child(odd) {
+    background-color: rgba(241, 243, 245, 0.9);
+}
+
+.criterion-row input,
+.alternative-row input,
+.criterion-row select {
+    font-size: 0.85rem;
+}
+
+.badge-rank-1 {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+}
+
+.badge-rank-2 {
+    background: linear-gradient(135deg, #6c757d, #adb5bd);
+}
+
+.badge-rank-3 {
+    background: linear-gradient(135deg, #198754, #20c997);
+}
+
+.badge-rank-other {
+    background: #6c757d;
+}
+
+#status {
+    min-height: 1.2rem;
+}
+
